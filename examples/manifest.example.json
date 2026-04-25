@@ -1,0 +1,63 @@
+{
+  "version": "2026.04.0",
+  "released_at": "2026-04-24T23:22:28.167969+00:00",
+  "table_count": 7,
+  "file_count": 71,
+  "data_cutoff": {
+    "year": 2026,
+    "month": 1
+  },
+  "download_date": "2026-04-24",
+  "tables": {
+    "aggregations": {
+      "files": 5,
+      "bytes": 31524391
+    },
+    "anomaly_flags": {
+      "files": 13,
+      "bytes": 2441519
+    },
+    "decline_fits": {
+      "files": 13,
+      "bytes": 10291211
+    },
+    "field_type_curves_district": {
+      "files": 13,
+      "bytes": 328336
+    },
+    "fit_status": {
+      "files": 13,
+      "bytes": 8635122
+    },
+    "peer_stats": {
+      "files": 1,
+      "bytes": 6395226
+    },
+    "well_production": {
+      "files": 13,
+      "bytes": 226765541
+    }
+  },
+  "files": [
+    {
+      "path": "latest/aggregations/wells_map_layer.parquet",
+      "bytes": 8459367,
+      "sha256": "d92c16f48fbd2e28ceb774f9a93304d23ee9ebb7ff70ca1563e6eb9d5b63e955"
+    },
+    {
+      "path": "latest/aggregations/wells_profile.parquet",
+      "bytes": 22755774,
+      "sha256": "d8b2b5ac7188a6b1344e07ed26332af11584fff832f9ef5fe22dca195d90efa5"
+    },
+    {
+      "path": "latest/peer_stats/peer_stats.parquet",
+      "bytes": 6395226,
+      "sha256": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "path": "latest/well_production/district_01.parquet",
+      "bytes": 18888888,
+      "sha256": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    }
+  ]
+}

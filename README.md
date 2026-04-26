@@ -227,6 +227,15 @@ ORDER BY 1,2;
 
 ---
 
+## Analysis
+
+You can point an agent of your choice to pointer duckdb to run an analysis. An example of production-engineering research:
+- Insights report: [`examples/production-insights-report-2026-04.md`](./examples/production-insights-report-2026-04.md)
+- Reproducible SQL pack: [`analysis/texas_production_insights.sql`](./analysis/texas_production_insights.sql)
+
+---
+
+
 ## Legal and attribution
 
 - This dataset is **derived** from publicly available source data published by the
